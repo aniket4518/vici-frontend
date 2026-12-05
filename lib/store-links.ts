@@ -3,6 +3,5 @@
 export const PLAY_STORE_URL =
   "https://play.google.com/store/apps/details?id=com.daur.daurapp";
 
-/* iOS ships through TestFlight for now — swap this for the App Store listing
-   URL once the public release is approved. */
-export const APP_STORE_URL = "https://testflight.apple.com/join/rPS6PWDN";
+export const APP_STORE_URL =
+  "https://apps.apple.com/us/app/daur/id6800861370";
